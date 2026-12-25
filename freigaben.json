@@ -12,6 +12,11 @@
   "c20-manufaktur-rohteil": {
     "von": "CABIN",
     "am": "2026-12-25",
-    "fingerabdruck": "405049a0660a41356d9a1ea655aadfdad8fa1d05f6a6a4e7dddef7b7e8f1c7d6"
+    "fingerabdruck": "081d00bf32ff762f63e299b868265e22fa1aea78ea795253c5692c507529b014"
+  },
+  "c08-the-original": {
+    "von": "CABIN",
+    "am": "2026-12-25",
+    "fingerabdruck": "48d336e28f329ad2baf6a65c2a0a09a61ba7f38dc43cdf9c90477521f76b200d"
   }
 }
